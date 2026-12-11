@@ -30,7 +30,7 @@ class EcommerceApplicationTests {
                         .param("category", "Electronics")
                         .param("minPrice", "50")
                         .param("maxPrice", "200"))
-                .andExpect(status().isOk())
+                .andExpect(status().isOk()) 
                 .andExpect(jsonPath("$.content[0].name").value("Blossom Mechanical Keyboard K8"));
 
         mockMvc.perform(get("/api/products/1"))
