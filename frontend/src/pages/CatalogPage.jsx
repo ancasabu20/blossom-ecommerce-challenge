@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { Link } from 'react-router';
 import { Search, ShoppingBag, PackageCheck, Download } from 'lucide-react';
 import httpClient from '../api/httpClient';
 import { useCart } from '../context/CartContext';
@@ -126,7 +127,7 @@ export default function CatalogPage() {
                   </span>
                 </div>
 
-                <h2 className="text-lg font-semibold text-slate-900 mb-1">{product.name}</h2>
+                <Link to={`/products/${product.id}`} className="block text-lg font-semibold text-slate-900 hover:text-indigo-600 mb-1">{product.name}</Link>
                 <p className="text-sm text-slate-600 mb-3">{product.description}</p>
 
                 {product.productType === 'PHYSICAL' && product.dimensions && (
