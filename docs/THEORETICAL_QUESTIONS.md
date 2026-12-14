@@ -1,5 +1,5 @@
 Answer in a separate document:
-1. Explain how you would implement the Repository pattern in this project.
+## 1. Explain how you would implement the Repository pattern in this project.
 In this project, I implement the repository pattern using spring Data JPA, to
 separate the business logic from the database:
 - Repository Interfaces (`UserRepository`, `ProductRepository`, `OrderRepository`):
