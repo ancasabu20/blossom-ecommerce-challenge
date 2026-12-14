@@ -29,6 +29,9 @@ To run this project you need:
    JWT_SECRET=7a8f9b2c4d6e1a3f5b7c9d0e2f4a6b8c1d3e5f7a9b0c2d4e6f8a1b3c5d7e9f0a
    ```
 
+   <img width="1428" height="761" alt="image" src="https://github.com/user-attachments/assets/336ae35c-7d7c-4df2-9130-415e3d52c46d" />
+
+
 3. Start the API server (automatically seeds initial physical and digital products):
    ```bash
    ./mvnw spring-boot:run
