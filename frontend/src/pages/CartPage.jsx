@@ -54,13 +54,13 @@ export default function CartPage() {
 
       <div className="bg-white rounded-xl border border-slate-200 divide-y divide-slate-200 mb-6">
         {items.map(({ product, quantity }) => (
-          <div key={product.id} className="p-4 flex items-center justify-between gap-4">
+          <div key={product.id} className="p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
               <h2 className="font-semibold text-slate-900">{product.name}</h2>
               <p className="text-sm text-slate-500">${Number(product.price).toFixed(2)} each · {product.stock} available</p>
             </div>
 
-            <div className="flex items-center gap-4">
+            <div className="flex items-center justify-between sm:justify-end gap-4">
               <input
                 type="number"
                 min={1}

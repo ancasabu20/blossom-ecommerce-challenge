@@ -26,6 +26,10 @@ class EcommerceApplicationTests {
 
     @Test
     void fullAuthCatalogAndOrderFlow() throws Exception {
+        mockMvc.perform(get("/v3/api-docs"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.info.title").value("Blossom E-Commerce API"));
+
         mockMvc.perform(get("/api/products")
                         .param("category", "Electronics")
                         .param("minPrice", "50")

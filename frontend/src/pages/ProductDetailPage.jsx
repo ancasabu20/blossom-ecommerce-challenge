@@ -37,7 +37,7 @@ export default function ProductDetailPage() {
         <span>Back to Catalog</span>
       </Link>
 
-      <div className="bg-white rounded-2xl border border-slate-200 p-8 shadow-xs">
+      <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs">
         <div className="flex items-center justify-between gap-2 mb-3">
           <span className="text-xs font-semibold uppercase tracking-wide px-3 py-1 rounded-full bg-indigo-50 text-indigo-700">
             {product.category}

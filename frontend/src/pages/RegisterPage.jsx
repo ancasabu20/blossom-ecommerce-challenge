@@ -26,8 +26,8 @@ export default function RegisterPage() {
   };
 
   return (
-    <div className="max-w-md mx-auto px-4 py-14">
-      <div className="bg-white p-8 rounded-2xl border border-slate-200 shadow-xs">
+    <div className="max-w-md mx-auto px-4 py-10 sm:py-14">
+      <div className="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-xs">
         <h1 className="text-2xl font-bold text-slate-900 mb-2">Create account</h1>
         <p className="text-sm text-slate-600 mb-6">Join Blossom Store to manage your orders.</p>
 
